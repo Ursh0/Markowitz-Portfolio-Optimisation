@@ -1,4 +1,4 @@
-# Portfolio Optimisation Lab (Markowitz + Single Index Model)
+# Portfolio Optimisation (Markowitz + Single Index Model)
 
 A spreadsheet-based portfolio analytics project that builds and compares
 optimal portfolios using **Modern Portfolio Theory (Markowitz
